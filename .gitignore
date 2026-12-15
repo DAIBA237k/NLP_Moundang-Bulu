@@ -6,4 +6,15 @@ __pycache__/
 # Modèles entraînés (lourds)
 *.pt
 *.bin
-data/
+
+# Données : ignorer par défaut
+data/*
+
+# Autoriser le dossier Moundang
+!data/Moundang/
+
+# Ignorer les ressources Moundang par défaut
+data/Moundang/*
+
+# Autoriser le dictionnaire
+!data/Moundang/mundang_dictionary.pdf
