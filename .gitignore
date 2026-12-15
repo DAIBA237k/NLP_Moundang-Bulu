@@ -1,0 +1,13 @@
+# Données : ne pas publier (licences variables)
+base_de_donnees/
+*.csv
+*.tsv
+
+# Environnement Python et fichiers générés
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Modèles entraînés
+*.pt
+*.bin
