@@ -6,3 +6,4 @@ __pycache__/
 # Modèles entraînés (lourds)
 *.pt
 *.bin
+data/
