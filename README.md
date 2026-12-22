@@ -1,4 +1,4 @@
-# Traduction automatique du moundang et de l'akiba vers le français
+# Traduction automatique du moundang et de le Bulu vers le français
 
 Projet du cours de traitement automatique du langage naturel (NLP), AS3.
 Encadrante : Marie Thérèse Mbia Ndi.
