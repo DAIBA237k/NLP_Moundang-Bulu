@@ -2,11 +2,11 @@
 
 Projet du cours de traitement automatique du langage naturel (NLP), AS3.
 Encadrante : Marie Thérèse Mbia Ndi.
-Auteur : Daiba Kagonbe Ezechiel. Groupe :Yano Payang Merveille et Ndongo Evelyn Juniors.
+Auteur : Daiba Kagonbe Ezechiel. Groupe :Yano Payang Merveille et Ndongo Abossolo Evelyn Junior.
 
 ## Présentation
 
-Ce projet construit et évalue de petits modèles de traduction du **moundang** et de l'**akiba**, deux langues du Cameroun, vers le **français**.
+Ce projet construit et évalue de petits modèles de traduction du **moundang** et du **bulu**, deux langues du Cameroun, vers le **français**.
 
 Le travail suit la démarche du cours :
 
@@ -24,7 +24,7 @@ La qualité de la démarche compte davantage que le score : les corpus sont peti
 | Langue | Source | Statut des données |
 |---|---|---|
 | Moundang | Corpus moundang-français (fichier PDF dans `data/`) | Licence à vérifier, données non publiées |
-| Akiba | à compléter : nom de la source, |
+| bulu | cameroon Bubles-Hugging Face,common Voice 28.0,AlCAM Multimodal dataset |corpus textuel parallele,versets alignables avec le francais,corpus audio transcrit 7957,corpus lexical et grammatical
 
 Les données brutes ne sont pas versionnées tant que leur licence n'a pas été vérifiée. Le dossier `data/` contient un `README.md` qui décrit la source, la licence et les étapes de nettoyage.
 
