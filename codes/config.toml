@@ -1,0 +1,6 @@
+# Configuration du TP 2
+langue_source = "bulu"
+langue_cible = "francais"
+source = 0      # première colonne = 0
+cible = 1
+entete = true
